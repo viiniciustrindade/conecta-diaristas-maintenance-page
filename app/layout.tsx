@@ -15,26 +15,22 @@ const inter = Inter({
 })
 
 export const metadata: Metadata = {
-  title: 'Conecta Diaristas — Em manutenção',
+  title: 'Conecta Diaristas',
   description:
     'Estamos preparando novidades para oferecer uma experiência ainda melhor. Fale conosco pelo WhatsApp.',
   generator: 'v0.app',
   icons: {
     icon: [
       {
-        url: '/icon-light-32x32.png',
-        media: '(prefers-color-scheme: light)',
+        url: '/favicon.ico',
+        sizes: 'any',
       },
       {
-        url: '/icon-dark-32x32.png',
-        media: '(prefers-color-scheme: dark)',
-      },
-      {
-        url: '/icon.svg',
-        type: 'image/svg+xml',
+        url: '/favicon.png',
+        type: 'image/png',
       },
     ],
-    apple: '/apple-icon.png',
+    apple: '/favicon.png',
   },
 }
 
